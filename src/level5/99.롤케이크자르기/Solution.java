@@ -14,7 +14,7 @@ class Solution {
         }
 
         for(int t : topping) {
-            left.put(getOrDefault(t,0) + 1);
+            left.put(t, getOrDefault(t,0) + 1);
             right.put(t,right.get(t)-1);
 
             if(right.get(t) == 0) {
@@ -32,6 +32,6 @@ class Solution {
         Solution s = new Solution();
 
         int[] toppings = {1,2,1,3,1,4,1,2};
-        System.out.println(s.solution());
+        System.out.println(s.solution(toppings));
     }
 }
